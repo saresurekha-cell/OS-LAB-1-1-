@@ -1,0 +1,5 @@
+echo "Welcome to Linux Lab" > file1.txt
+cat file1.txt
+cp file1.txt file3.txt
+cat file3.txt
+ls -l
